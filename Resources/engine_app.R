@@ -221,7 +221,7 @@
 # ---- 中英文界面语言（默认跟随系统 + 应用内可热切换：前端就地换文案，ui_lang 通知服务端重算输出，不重启引擎）----
 .RC_LANG <- "zh"
 # ---- 版本标识（须与壳 Info.plist 的 CFBundleShortVersionString 同步；架构启动时自动检测）----
-.RC_VERSION <- "0.2.0"
+.RC_VERSION <- "0.2.1"
 .RC_ARCH <- local({
   a <- tolower(Sys.info()[["machine"]])
   if (a %in% c("arm64", "aarch64")) "Apple Silicon" else if (a == "x86_64") "Intel" else a

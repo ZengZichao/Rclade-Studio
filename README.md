@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ZengZichao/Rclade-Studio/actions/workflows/ci.yml/badge.svg)](https://github.com/ZengZichao/Rclade-Studio/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Version](https://img.shields.io/badge/version-v0.2.0-blue.svg)](https://github.com/ZengZichao/Rclade-Studio/releases)
+[![Version](https://img.shields.io/badge/version-v0.2.1-blue.svg)](https://github.com/ZengZichao/Rclade-Studio/releases)
 [![Platform](https://img.shields.io/badge/platform-macOS%2011%2B%20arm64-lightgrey.svg)](#platform-support--平台支持)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0001--6553--970X-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0001-6553-970X)
 
@@ -78,7 +78,7 @@ PDF/PNG export requires macOS ≥ 11.3. Full platform analysis: [docs/ARCHITECTU
 Grab the latest release from the [Releases](https://github.com/ZengZichao/Rclade-Studio/releases) page.
 从 [Releases](https://github.com/ZengZichao/Rclade-Studio/releases) 页面下载最新版本。
 
-Current version / 当前版本: **v0.2.0** · [CHANGELOG](CHANGELOG.md)
+Current version / 当前版本: **v0.2.1** · [CHANGELOG](CHANGELOG.md)
 
 | Edition / 版本 | Contents / 内容 | Local R required / 需自备 R |
 |---|---|---|
@@ -119,7 +119,7 @@ Prerequisites: macOS ≥ 11, Xcode Command Line Tools, and R ≥ 4.1 with `Rclad
 ./scripts/bundle_runtime.sh   # optional: bundle R + Rclade into Resources/R
 ./build_app.sh                # build dist/RcladeStudio.app
 open dist/RcladeStudio.app
-./scripts/release.sh          # package dist/RcladeStudio-0.2.0-arm64.zip (+ -slim)
+./scripts/release.sh          # package dist/RcladeStudio-0.2.1-arm64.zip (+ -slim)
 ```
 
 Run the round-trip test in an environment with R + Rclade:
@@ -154,7 +154,7 @@ Rclade-Studio/
 │   ├── ARCHITECTURE.md       # Shell-engine architecture, protocol, platform support
 │   └── BUILDING.md           # Build, bundle, release, test & CI guide
 ├── .github/                  # CI workflow, issue/PR templates, contributing & security policies
-├── Info.plist                # Bundle metadata (version 0.2.0)
+├── Info.plist                # Bundle metadata (version 0.2.1)
 ├── build_app.sh              # swiftc -> assemble .app -> ad-hoc codesign
 ├── CHANGELOG.md              # Version history
 ├── CITATION / CITATION.cff   # Citation metadata

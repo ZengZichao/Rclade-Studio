@@ -4,7 +4,7 @@
 
 | 版本 / Version | 支持 / Supported |
 | --- | --- |
-| 0.2.x（latest release: v0.2.0） | ✅ |
+| 0.2.x（latest release: v0.2.1） | ✅ |
 | < 0.2.0 | ❌ |
 
 ## 报告漏洞 / Reporting a Vulnerability
