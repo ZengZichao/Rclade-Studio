@@ -2,6 +2,13 @@ name: 功能建议 / Feature request
 description: 提出新功能或改进建议
 labels: ["enhancement"]
 body:
+  - type: checkboxes
+    id: preflight
+    attributes:
+      label: 提交前确认
+      options:
+        - label: 我已搜索现有 Issue 与文档，未找到相同建议
+          required: true
   - type: textarea
     id: problem
     attributes:
