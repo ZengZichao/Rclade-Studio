@@ -18,6 +18,7 @@
 
 ### Fixed
 - 同步 `Resources/engine_app.R` 中的 `.RC_VERSION` 为 `0.2.0`，与 `Info.plist` 的 `CFBundleShortVersionString` 一致（引擎界面显示的版本号此前停留在 0.1.0）。
+- 修复 CI `test` job 缺少 `libharfbuzz-dev` / `libfribidi-dev` 导致 `textshaping` 编译失败、进而 `marquee → ggforce → deeptime → Rclade` 安装失败的问题。
 
 ## [0.2.0] - 2026-11-02
 

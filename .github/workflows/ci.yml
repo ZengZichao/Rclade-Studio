@@ -55,6 +55,7 @@ jobs:
           sudo apt-get install -y --no-install-recommends \
             libx11-dev libxext-dev libxrender1 libxtst6 \
             libfreetype6-dev libjpeg-dev libpng-dev libtiff5-dev \
+            libharfbuzz-dev libfribidi-dev \
             libcurl4-openssl-dev libssl-dev zlib1g-dev libicu-dev
           echo "--- headers present ---"
           # curl.h 装在 multiarch 路径下（/usr/include/x86_64-linux-gnu/curl），
