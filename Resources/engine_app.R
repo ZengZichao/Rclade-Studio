@@ -10,7 +10,7 @@
 #       UI 串结构化复用包内共享解析器（与 CLI 同源）：
 #         getFromNamespace("parse_plot_params", "Rclade")
 #
-# 相对包内 1.1.4 版 UI 的增量（方案 §5–§6，M2/M3）：
+# 相对包内 1.1.4 版 UI 的增量：
 #   1) 树源三分：文件（上传/路径/拖入）/ 粘贴 Newick / 示例树，一键载入示例树；
 #   2) 实时预览（去按钮化）：参数 reactive + debounce(450ms)，错误内联展示；
 #   3) 可复现代码导出框（核心卖点）：diff 基准取 formals(plot_timetree) 动态默认值，
@@ -218,10 +218,10 @@
 
 # ==================================================================== 引擎 ====
 
-# ---- 中英文界面语言（默认跟随系统 + 应用内可切换；切换由壳重启引擎生效，界面按启动语言一次性构建）----
+# ---- 中英文界面语言（默认跟随系统 + 应用内可热切换：前端就地换文案，ui_lang 通知服务端重算输出，不重启引擎）----
 .RC_LANG <- "zh"
 # ---- 版本标识（须与壳 Info.plist 的 CFBundleShortVersionString 同步；架构启动时自动检测）----
-.RC_VERSION <- "0.1.0"
+.RC_VERSION <- "0.2.0"
 .RC_ARCH <- local({
   a <- tolower(Sys.info()[["machine"]])
   if (a %in% c("arm64", "aarch64")) "Apple Silicon" else if (a == "x86_64") "Intel" else a

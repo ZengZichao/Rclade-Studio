@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use Rclade Studio in your research, please cite this software together with the underlying Rclade R package."
+type: software
+title: "Rclade Studio"
+abstract: "A native macOS desktop client for the Rclade R package: it locates R, verifies dependencies, launches the bundled enhanced Shiny engine on 127.0.0.1, and presents it as a real app window via WKWebView."
+authors:
+  - family-names: Zeng
+    given-names: Zichao
+    orcid: "https://orcid.org/0000-0001-6553-970X"
+version: 0.2.0
+date-released: 2026-11-02
+license: MIT
+repository-code: "https://github.com/ZengZichao/Rclade-Studio"
+url: "https://github.com/ZengZichao/Rclade-Studio"
+keywords:
+  - phylogenetics
+  - phylogenetic tree
+  - R
+  - Shiny
+  - macOS
+references:
+  - type: software
+    title: "Rclade: automated taxonomic collapsing and geological-timescale annotation of time-calibrated phylogenetic trees in R"
+    authors:
+      - family-names: Zeng
+        given-names: Zichao
+    year: 2026
+    doi: "10.64898/2026.08.27.747462"
+    url: "https://github.com/ZengZichao/Rclade"

@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
-# Rclade Studio M2 往返测试：预览参数 -> 导出代码 -> 干净环境 eval -> 与直接调用一致。
+# Rclade Studio 往返测试：预览参数 -> 导出代码 -> 干净环境 eval -> 与直接调用一致。
 #
-# 覆盖方案 §5.2 契约：
+# 覆盖的导出契约：
 #   - diff 基准动态取 formals(plot_timetree)，只导出非默认参数；
 #   - tree 落地规则：示例树 data(example_tree) / 粘贴 ape::read.tree(text=) /
 #     文件 read_tree_auto("<真实路径>")（含多树 tree_index/multi_tree_mode）；

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 使用说明 / User Guide
+    url: https://github.com/ZengZichao/Rclade-Studio/blob/main/使用说明.md
+    about: 安装前提、首次打开、功能一览与常见问题。
+  - name: 安全问题 / Security
+    url: https://github.com/ZengZichao/Rclade-Studio/security/advisories/new
+    about: 请勿公开提交安全漏洞，使用私有漏洞报告渠道。
+  - name: 架构与平台支持 / Architecture & Platform Support
+    url: https://github.com/ZengZichao/Rclade-Studio/blob/main/docs/ARCHITECTURE.md
+    about: 外壳–引擎架构、启动协议与平台支持现状（含 macOS / Windows / Linux）。
