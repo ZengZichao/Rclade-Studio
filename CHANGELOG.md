@@ -6,6 +6,8 @@
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-21
+
 ### Added
 - 文档体系：新增 [docs/README.md](docs/README.md)（文档导航与维护约定）、[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)（架构、协议与平台支持分析）、[docs/BUILDING.md](docs/BUILDING.md)（构建、打包、测试与 CI 指南）。
 - 新增 `CHANGELOG.md` 与机器可读引用文件 `CITATION.cff`；新增 `.github/ISSUE_TEMPLATE/config.yml`（Issue 联系入口）。
@@ -47,6 +49,7 @@
 - 增强 Shiny 引擎 `Resources/engine_app.R`：三种树源（文件 / 粘贴 Newick / 示例树）、拖入即用、实时预览（450 ms 防抖）、可复现代码导出、PDF/PNG 导出、中英双语界面。
 - 往返测试 `tests/test_roundtrip.R`、构建脚本 `build_app.sh`、打包脚本 `scripts/release.sh`、用户手册 `使用说明.md`、`CITATION` 与 MIT `LICENSE`。
 
-[Unreleased]: https://github.com/ZengZichao/Rclade-Studio/compare/v0.2.0...HEAD
+[Unreleased]: https://github.com/ZengZichao/Rclade-Studio/compare/v0.2.1...HEAD
+[0.2.1]: https://github.com/ZengZichao/Rclade-Studio/compare/v0.2.0...v0.2.1
 [0.2.0]: https://github.com/ZengZichao/Rclade-Studio/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/ZengZichao/Rclade-Studio/releases/tag/v0.1.0
